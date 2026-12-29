@@ -20,6 +20,13 @@ function App() {
           <option key={nombre} value={nombre}>{nombre}</option>
         ))}
       </select>
+      <label htmlFor="hijos">Hijos a cargo</label>
+      <select id="hijos">
+        <option value="0">Ninguno</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3 o más</option>
+      </select>
       <button type='submit'>Calcular</button>
     </form>
   )
